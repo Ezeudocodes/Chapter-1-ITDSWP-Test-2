@@ -1,0 +1,123 @@
+[
+  {
+    "objectID": "revealjs-practice.html#why-you-shouldnt-practice-data-science-without-one",
+    "href": "revealjs-practice.html#why-you-shouldnt-practice-data-science-without-one",
+    "title": "Chapter Summary and Slideshow",
+    "section": "Why You Shouldn’t Practice Data Science Without One",
+    "text": "Why You Shouldn’t Practice Data Science Without One\nHere are real-world problems that happen when data scientists work alone:\n\nYou Build Something UselessYou Misinterpret the DataYou Miss Important FeaturesYour Model Is Technically Correct but Practically DangerousYou Waste Months on the Wrong Problem\n\n\nYou create a model that predicts patient readmission. But you didn’t know that “readmission” in the data includes planned follow-up surgeries — things hospitals don’t want to reduce. Your model optimizes for the wrong thing.\nDomain expert would have caught this in 5 minutes.\n\n\nYou see a spike in customer complaints in December and flag it as a problem.\nA retail domain expert knows December is holiday season — of course complaints spike, so does everything else. The metric to watch is “complaints per 1,000 orders,” not raw complaints.\n\n\nYou’re predicting crop yield and focus on weather and soil data.\nA farmer tells you that the specific variety of seed planted and whether the neighboring field had a pest outbreak last year matter more than half your variables.\n\n\nYour healthcare cost model “discovers” that patients with a certain billing code are expensive. You recommend flagging them early.\nA doctor recognizes that code is for palliative care (end-of-life comfort). Your model would essentially flag dying people as “cost problems.”\n\n\nYou spend 3 months building a fancy churn prediction model.\nA domain expert could have told you on day 1: “Churn isn’t our problem — our contracts are 2-year minimum. Our real problem is customers downgrading their plan mid-contract, which isn’t even labeled as churn in your data.”",
+    "crumbs": [
+      "Chapter Summary",
+      "Documents",
+      "What is a Domain Expert?"
+    ]
+  },
+  {
+    "objectID": "revealjs-practice.html#the-simple-analogy",
+    "href": "revealjs-practice.html#the-simple-analogy",
+    "title": "Chapter Summary and Slideshow",
+    "section": "The Simple Analogy",
+    "text": "The Simple Analogy\n\nData science without a domain expert is like being a translator who speaks the language fluently but has never visited the country.\n\nYou can translate words perfectly. But you’ll miss idioms, cultural context, and whether you’re accidentally saying something offensive. The “translation” (your model) will be technically correct but practically broken.",
+    "crumbs": [
+      "Chapter Summary",
+      "Documents",
+      "What is a Domain Expert?"
+    ]
+  },
+  {
+    "objectID": "revealjs-practice.html#what-data-scientists-actually-do-with-domain-experts",
+    "href": "revealjs-practice.html#what-data-scientists-actually-do-with-domain-experts",
+    "title": "Chapter Summary and Slideshow",
+    "section": "What Data Scientists Actually Do With Domain Experts",
+    "text": "What Data Scientists Actually Do With Domain Experts\n\n\n\nData Scientist Brings\nDomain Expert Brings\n\n\n\n\nStatistical methods\nContext and meaning\n\n\nCoding and tools\nWhat questions matter\n\n\nMachine learning\nWhat answers are actionable\n\n\nData cleaning\nWhat “clean” actually looks like\n\n\n\nTogether, they build things that actually work in the real world.\n\n\nYou can practice data science without a domain expert — just like you can cook without tasting your food. But the results will often be wrong, useless, or harmful without you realizing it.",
+    "crumbs": [
+      "Chapter Summary",
+      "Documents",
+      "What is a Domain Expert?"
+    ]
+  },
+  {
+    "objectID": "revealjs-practice.html#types-of-data-analysis-questions",
+    "href": "revealjs-practice.html#types-of-data-analysis-questions",
+    "title": "Chapter Summary and Slideshow",
+    "section": "Types of data analysis questions",
+    "text": "Types of data analysis questions\n\n1. Descriptive Analysis2. Exploratory Analysis3. Predictive Analysis4. Inferential Analysis5. Causal Analysis6. Mechanistic Analysis\n\n\nGoal: Summarize and describe what happened or what the data looks like.\nExample: “What were our total sales in Q3 2026?”\n→ You calculate total revenue, average transaction size, and number of transactions for that quarter.\n\n\nGoal: Discover patterns, relationships, or anomalies without a pre-defined hypothesis.\nExample: “Are there any unexpected clusters in our customer purchase behavior?”\n→ You plot and explore the data to find that customers who buy protein powder also tend to buy yoga mats—something you weren’t specifically looking for.\n\n\nGoal: Forecast future outcomes or unknown values based on historical data.\nExample: “How many units will we sell next month?”\n→ You build a model using past sales data, seasonality, and trends to forecast next month’s demand.\n\n\nGoal: Draw conclusions about a larger population from a sample of data, while accounting for uncertainty.\nExample: “Do our survey results suggest that most customers are satisfied with our service?”\n→ You survey 500 customers and use statistical methods to infer whether the satisfaction rate likely holds for your entire customer base, including a confidence interval.\n\n\nGoal: Determine whether one factor directly affects another, typically through controlled experiments.\nExample: “Did our new email campaign cause an increase in sign-ups?”\n→ You run an A/B test where Group A receives the new email and Group B doesn’t, then compare sign-up rates to establish causation.\n\n\nGoal: Understand the precise process or system of how variables interact to produce an outcome—often involving known physical, biological, or engineered relationships.\nExample: “How does increasing the oven temperature by 10°C affect the chemical reactions during bread baking?”\n→ You model the specific heat transfer, yeast fermentation rates, and Maillard reaction kinetics to explain exactly how temperature changes alter the final product.",
+    "crumbs": [
+      "Chapter Summary",
+      "Documents",
+      "What is a Domain Expert?"
+    ]
+  },
+  {
+    "objectID": "revealjs-practice.html#quick-comparison-table",
+    "href": "revealjs-practice.html#quick-comparison-table",
+    "title": "Chapter Summary and Slideshow",
+    "section": "Quick Comparison Table",
+    "text": "Quick Comparison Table\n\n\n\n\n\n\n\n\nType\nFocus\nTypical Question Words\n\n\n\n\nDescriptive\nWhat happened?\nWhat, how many, how much\n\n\nExploratory\nWhat patterns exist?\nWhat if, what relationships\n\n\nPredictive\nWhat will happen?\nWill, forecast, project\n\n\nInferential\nWhat is true for the whole?\nDoes this apply generally\n\n\nCausal\nWhat causes what?\nDid X cause Y\n\n\nMechanistic\nHow exactly does it work?\nHow does, what is the process\n\n\n\n\nEach type builds on different assumptions and methods—descriptive and exploratory are often starting points, while predictive, inferential, causal, and mechanistic require increasingly specific data structures and experimental designs.",
+    "crumbs": [
+      "Chapter Summary",
+      "Documents",
+      "What is a Domain Expert?"
+    ]
+  },
+  {
+    "objectID": "revealjs-practice.html#types-of-data-analysis-tools",
+    "href": "revealjs-practice.html#types-of-data-analysis-tools",
+    "title": "Chapter Summary and Slideshow",
+    "section": "Types of Data analysis tools",
+    "text": "Types of Data analysis tools\n\n1. Summarization2. Visualization3. Classification5. Regression6. Clustering7. EstimationQuestion\n\n\nComputing and reporting aggregated values pertaining to a data set. Summarization is most often used to answer descriptive questions, and can occasionally help with answering exploratory questions. For example, you might use summarization to answer the following question: What is the average race time for runners in this data set?\n\n\nPlotting data graphically. Visualization is typically used to answer descriptive and exploratory questions, but plays a critical supporting role in answering all of data analysis questions, For example, you might use visualization to answer the following question: Is there any relationship between race time and age for runners in this data set?\n\n\nPredicting a class or category for a new observation. Classification is used to answer predictive questions. For example, you might use classification to answer the following question: Given measurements of a tumor’s average cell area and perimeter, is thetumor benign or malignant?\n\n\npredicting a quantitative value for a new observation. Regression is also used to answer predictive questions. For example, you might use regression to answer the following question: What will be the race time for a 20-year-old runner who weighs 50 kg?\n\n\nFinding previously unknown/unlabeled subgroups in a data set. Clustering is often used to answer exploratory questions. For example, you might use clustering to answer the following question: What products are commonly bought together on Amazon?\n\n\nTaking measurements for a small number of items from a large group and making a good guess for the average or proportion for the large group. Estimation is used to answer inferential questions. For example, you might use estimation to answer the following\n\n\nGiven a survey of cellphone ownership of 100 Canadians, what proportion of the entire Canadian population own Android phones?",
+    "crumbs": [
+      "Chapter Summary",
+      "Documents",
+      "What is a Domain Expert?"
+    ]
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html",
+    "href": "01-chapter-summary-documents.html",
+    "title": "Chapter Summary for HTML Document",
+    "section": "",
+    "text": "1 Chapter Objectives\n  2 Explanation of Domain Expert\n  3 Loading a tabular data set\n  4 Naming things in python\n  5 Creating subsets of data frames with [ ] & loc[ ]\n  \n  5.1 Using [ ] to filter rows\n  5.2 Using [ ] to select columns\n  5.3 Using loc[ ] to filter rows and select columns\n  \n  6 Using sort_values and head to select rows by ordered values\n  7 Adding and modifying columns\n  8 Combining steps with chaining and multiline expressions\n  9 Exploring data with visualizations\n  \n  9.1 Using altair to create a bar plot\n  9.2 Formatting altair charts\n  9.3 Putting it all together\n  \n  10 Accessing documentation"
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html#using-to-filter-rows",
+    "href": "01-chapter-summary-documents.html#using-to-filter-rows",
+    "title": "Chapter Summary for HTML Document",
+    "section": "5.1 Using [ ] to filter rows",
+    "text": "5.1 Using [ ] to filter rows\n\ncan_lang: represents the object name of the data frame\n\n\nlogical statement: evaluates to True or False for each row in the data frame; the [] operation keeps only those rows for which the logical statement evaluates to True.\nThe given condition for the logical statement: return a data frame that has every column(variable) from the can_lang data frame but only keep the rows(observations) corresponding to the Aboriginal languages category\nThe logical statement uses the equivalency operator == to filter the values of the category column for the rows with the value \"Aboriginal languages\"\n\n\n“category”: represents the name of the column(variable) to filter through\n“Aboriginal languages”: represents the value(row/observation) to look for in the selected column \\downarrow\n\n\n\nView Code\ncan_lang[can_lang[\"category\"] == \"Aboriginal languages\"]\n\n\n\n\n\n\n\n\n\ncategory\nlanguage\nmother_tongue\nmost_at_home\nmost_at_work\nlang_known\n\n\n\n\n0\nAboriginal languages\nAboriginal languages, n.o.s.\n590\n235\n30\n665\n\n\n5\nAboriginal languages\nAlgonquian languages, n.i.e.\n45\n10\n0\n120\n\n\n6\nAboriginal languages\nAlgonquin\n1260\n370\n40\n2480\n\n\n12\nAboriginal languages\nAthabaskan languages, n.i.e.\n50\n10\n0\n85\n\n\n13\nAboriginal languages\nAtikamekw\n6150\n5465\n1100\n6645\n\n\n...\n...\n...\n...\n...\n...\n...\n\n\n191\nAboriginal languages\nThompson (Ntlakapamux)\n335\n20\n0\n450\n\n\n195\nAboriginal languages\nTlingit\n95\n0\n10\n260\n\n\n196\nAboriginal languages\nTsimshian\n200\n30\n10\n410\n\n\n206\nAboriginal languages\nWakashan languages, n.i.e.\n10\n0\n0\n25\n\n\n210\nAboriginal languages\nWoods Cree\n1840\n800\n75\n2665\n\n\n\n\n67 rows × 6 columns"
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html#using-to-select-columns",
+    "href": "01-chapter-summary-documents.html#using-to-select-columns",
+    "title": "Chapter Summary for HTML Document",
+    "section": "5.2 Using [ ] to select columns",
+    "text": "5.2 Using [ ] to select columns\n\ncan_lang : represents the object name of the dataframe\n[“language”, “mother_tongue”] : represents the names of the columns that will be selected from the original/input data frame(can_lang)\nThe [ ]  operation returns/outputs a data frame that has all the rows of the original data frame, but only those columns that were listed inside the square brackets [ ].\n\n\n\nView Code\ncan_lang[[\"language\", \"mother_tongue\"]]\n\n\n\n\n\n\n\n\n\nlanguage\nmother_tongue\n\n\n\n\n0\nAboriginal languages, n.o.s.\n590\n\n\n1\nAfrikaans\n10260\n\n\n2\nAfro-Asiatic languages, n.i.e.\n1150\n\n\n3\nAkan (Twi)\n13460\n\n\n4\nAlbanian\n26895\n\n\n...\n...\n...\n\n\n209\nWolof\n3990\n\n\n210\nWoods Cree\n1840\n\n\n211\nWu (Shanghainese)\n12915\n\n\n212\nYiddish\n13555\n\n\n213\nYoruba\n9080\n\n\n\n\n214 rows × 2 columns"
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html#using-loc-to-filter-rows-and-select-columns",
+    "href": "01-chapter-summary-documents.html#using-loc-to-filter-rows-and-select-columns",
+    "title": "Chapter Summary for HTML Document",
+    "section": "5.3 Using loc[ ] to filter rows and select columns",
+    "text": "5.3 Using loc[ ] to filter rows and select columns\n\ncan_lang: represents the object name of the data frame\ncan_lang[“category”] == “Aboriginal languages”: represents the logic statement that is used to filter through the rows with a given condition\n[“language”, “mother_tongue”]: represents the list that is used to select the desired columns\nExplanation for the dot(.) in can_lang.loc[ ]\n\nFor can_lang.loc[ ], the can_lang data frame on the left of the dot(.) gives/provides the loc[ ] operation on the right\nThe thing on the left is accessed with the dot(.) syntax then the thing on the left gives the thing on the right\nNB: The thing on the left gives the thing on the right using the dot syntax\n\nUsing obj.f( ) to explain the dot syntax\n\nThe object named Obj gives the function f( ) using the dot(.) syntax\nf( ) can be called a method of obj or an operation on obj\n\nUsing obj.X to explain the dot syntax\n\nThe object named obj gives another object named X using the dot(.) syntax\nX can be called an attribute of obj\n\naboriginal_lang: outputs/returns a data frame containing only rows where the category/value label is “Aboriginal languages” and only the the selected columns named language and mother_tongue. \\downarrow\n\n\n\nView Code\naboriginal_lang = can_lang.loc[\n    can_lang[\"category\"] == \"Aboriginal languages\", [\"language\", \"mother_tongue\"]\n]\naboriginal_lang\n\n\n\n\n\n\n\n\n\nlanguage\nmother_tongue\n\n\n\n\n0\nAboriginal languages, n.o.s.\n590\n\n\n5\nAlgonquian languages, n.i.e.\n45\n\n\n6\nAlgonquin\n1260\n\n\n12\nAthabaskan languages, n.i.e.\n50\n\n\n13\nAtikamekw\n6150\n\n\n...\n...\n...\n\n\n191\nThompson (Ntlakapamux)\n335\n\n\n195\nTlingit\n95\n\n\n196\nTsimshian\n200\n\n\n206\nWakashan languages, n.i.e.\n10\n\n\n210\nWoods Cree\n1840\n\n\n\n\n67 rows × 2 columns"
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html#using-altair-to-create-a-bar-plot",
+    "href": "01-chapter-summary-documents.html#using-altair-to-create-a-bar-plot",
+    "title": "Chapter Summary for HTML Document",
+    "section": "9.1 Using altair to create a bar plot",
+    "text": "9.1 Using altair to create a bar plot\n\nMany functions in pandas and altair require tidy data\nCreate a bar plot using the mother_tongue and language columns from the ten_lang data frame\nChart( ): Use to create an altair chart object\nten_lang: This objdect name/variable provides the data frame\n.mark_bar( ): This function specifies for a bar plot\n.encode(x=“language”, y=“mother_tongue”): This function specifies which columns from the data frame will be used for thr x and y axes\n\n\n\nView Code\nimport altair as alt\n\nbarplot_mother_tongue = (\n    alt.Chart(ten_lang).mark_bar().encode(x=\"language\", y=\"mother_tongue\")\n)\n\nbarplot_mother_tongue.save(\n    r\"C:\\Users\\pc\\Github repositories\\Introduction-to-Data-Science-with-Python\\Notebook Outputs\\images\\barplot_mother_tongue_chart1.png\"\n)\n\nbarplot_mother_tongue"
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html#formatting-altair-charts",
+    "href": "01-chapter-summary-documents.html#formatting-altair-charts",
+    "title": "Chapter Summary for HTML Document",
+    "section": "9.2 Formatting altair charts",
+    "text": "9.2 Formatting altair charts\n\nx=alt.X(“language”).title(“Language”): represents the addition of a title to the X axis using the .title( ) method to make the title more informative, do the same with the Y axis using .title(“Mother Tongue (Number of Canadian Residents)”)\n\n\n\nView Code\nbarplot_mother_tongue = (\n    alt.Chart(ten_lang)\n    .mark_bar()\n    .encode(\n        x=alt.X(\"language\").title(\"Language\"),\n        y=alt.Y(\"mother_tongue\").title(\"Mother Tongue (Number of Canadian Residents)\"),\n    )\n)\n\nbarplot_mother_tongue.save(\n    r\"C:\\Users\\pc\\Github repositories\\Introduction-to-Data-Science-with-Python\\Notebook Outputs\\images\\barplot_mother_tongue_chart2.png\"\n)\n\nbarplot_mother_tongue\n\n\n\n\n\n\n\n\n\nRotate the bars of the graph to be horizontal, because the vertical language names in the previous bar graph x axis are difficult to read\nTo rotate the bars, swap the column name and title of the X and Y axes in the previous graph \\downarrow\n\n\n\nView Code\nbarplot_mother_tongue_axis = (\n    alt.Chart(ten_lang)\n    .mark_bar()\n    .encode(\n        x=alt.X(\"mother_tongue\").title(\"Mother Tongue (Number of Canadian Residents)\"),\n        y=alt.Y(\"language\").title(\"Language\"),\n    )\n)\n\nbarplot_mother_tongue_axis.save(\n    r\"C:\\Users\\pc\\Github repositories\\Introduction-to-Data-Science-with-Python\\Notebook Outputs\\images\\barplot_mother_tongue_axis_chart1.png\"\n)\n\nbarplot_mother_tongue_axis\n\n\n\n\n\n\n\n\n\nOrganize the bars in the graph according to the number of Canadian residents reporting each language\nsort(“x”): Use the sort method to order the terms/values of the Language variable(y axis) based on the values of the mother tongue variable on the x-axis\nThe default sort( ) order is ascending(small to big)\n\n\n\nView Code\nordered_barplot_mother_tongue = (\n    alt.Chart(ten_lang)\n    .mark_bar()\n    .encode(\n        x=alt.X(\"mother_tongue\").title(\"Mother Tongue (Number of Canadian Residents)\"),\n        y=alt.Y(\"language\").sort(\"x\").title(\"Language\"),\n    )\n)\n\nordered_barplot_mother_tongue.save(\n    r\"C:\\Users\\pc\\Github repositories\\Introduction-to-Data-Science-with-Python\\Notebook Outputs\\images\\ordered_barplot_mother_tongue_chart1.png\"\n)\n\nordered_barplot_mother_tongue"
+  },
+  {
+    "objectID": "01-chapter-summary-documents.html#putting-it-all-together",
+    "href": "01-chapter-summary-documents.html#putting-it-all-together",
+    "title": "Chapter Summary for HTML Document",
+    "section": "9.3 Putting it all together",
+    "text": "9.3 Putting it all together\n\nData science workflow example\n\n\nStep 1Step 2Step 3Step 4\n\n\n# Load the data set\n\ncan_lang = pd.read_csv(\n    r\"C:\\Users\\pc\\Github repositories\\Introduction-to-Data-Science-with-Python\\Practice Data\\can_lang.csv\"\n)\n\n\n# Compute with the dataset\n\n# obtain the 10 most common Aboriginal languages\nten_lang = (\n    can_lang.loc[\n        can_lang[\"category\"] == \"Aboriginal languages\", [\"language\", \"mother_tongue\"]\n    ]\n    .sort_values(by=\"mother_tongue\", ascending=False)\n    .head(10)\n)\n\n\n# Create the data visualization\n\nten_lang_plot = (\n    alt.Chart(ten_lang)\n    .mark_bar()\n    .encode(\n        x=alt.X(\"mother_tongue\").title(\"Mother Tongue (Number of Canadian Residents)\"),\n        y=alt.Y(\"language\").sort(\"x\").title(\"Language\"),\n    )\n)\n\n\n# Save the visualization to a specific external folder\n\nten_lang_plot.save(\n    r\"C:\\Users\\pc\\Github repositories\\Introduction-to-Data-Science-with-Python\\Notebook Outputs\\images\\ten_lang_plot_chart1.png\"\n)\n\n# Data visualization output\nten_lang_plot"
+  }
+]
